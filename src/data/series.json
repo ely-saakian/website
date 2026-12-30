@@ -4,5 +4,11 @@
     "description": "From “it feels slow” to what the main thread is actually doing.",
     "coverImage": "/images/blog/react-performance-series.jpg",
     "coverAlt": "A stopwatch whose face is three orbit rings around a dot"
+  },
+  {
+    "name": "Shipping with agents",
+    "description": "What I learned building and shipping Gymento with AI agents.",
+    "coverImage": "/images/blog/shipping-with-agents-series.jpg",
+    "coverAlt": "Three wind-up toy robots carrying a large parcel tied with orange string"
   }
 ]
