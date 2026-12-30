@@ -83,9 +83,11 @@ function ProductList({ items }) {
   // ⚠️ runs every render
   const sorted = items.sort((a, b) => b.rating - a.rating);
   return (
-
-      {sorted.map(item => )}
-
+    <ul>
+      {sorted.map((item) => (
+        <li key={item.id}>{item.name}</li>
+      ))}
+    </ul>
   );
 }
 ```

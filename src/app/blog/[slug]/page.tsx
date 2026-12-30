@@ -41,7 +41,19 @@ export async function generateMetadata({
 
   return {
     title: `${post.title} | Ely Saakian`,
+    description: post.description,
     authors: [{ name: "Ely Saakian" }],
+    // Next replaces the layout's openGraph as a whole, so every field is set here.
+    // The image comes from opengraph-image.tsx.
+    openGraph: {
+      type: "article",
+      title: post.title,
+      description: post.description,
+      url: postUrl,
+      siteName: "Ely Saakian - Product Engineer",
+      publishedTime: post.date,
+      authors: ["Ely Saakian"],
+    },
     twitter: {
       card: "summary_large_image",
       title: post.title,
